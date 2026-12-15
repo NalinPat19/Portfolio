@@ -1,9 +1,18 @@
-# Nalin Patel - Portfolio V2
+# Nalin Patel | Professional Portfolio
 
-Open `index.html` for a local preview. Home, About, Experience, Projects and Contact are separate HTML pages. Six original project case studies are retained. `style.css` controls the design and `script.js` controls theme, project filters and storyboard navigation. Replace `assets/resume.pdf` with a privacy-reviewed version when updating your résumé.
+[Visit the portfolio](https://nalinpat19.github.io/Portfolio/)
 
-## Publish after review
-Upload the contents (not the ZIP or enclosing folder) to NalinPat19/Portfolio, then enable GitHub Pages from main / root. https://docs.github.com/en/pages/quickstart
+A personal website showcasing my background in business analytics, artificial intelligence, human resources and finance. Includes six academic case studies with design iterations, findings and supporting resources where available.
 
-## Before public upload
-Review all assets for personal information and confirm permissions to share group work, recording, course assets and data. The video is a recording, not a live VEV site; other Flourish charts are static. The map requires external dependencies and internet. Coursework figures are not independently verified. The public résumé replaces personal phone and Gmail with university email.
+## Projects
+- Predicting Maple Leafs Home Game Attendance
+- Flying Beyond Expectations: Airline Passenger Satisfaction
+- Redesigning John Snow's Cholera Map
+- Chasing Bitcoin, Risking Tuition
+- Why Groceries Still Feel Expensive
+- First Jobs, New Rules
+
+Built with HTML, CSS and JavaScript and hosted on GitHub Pages. Group projects retain their attribution. The VEV project is presented as a recorded demonstration; the interactive map requires internet access for external map dependencies. Coursework figures are not independently verified.
+
+## Maintenance
+Open `index.html` for a local preview. Update `assets/resume.pdf` with a privacy-reviewed copy when needed.
